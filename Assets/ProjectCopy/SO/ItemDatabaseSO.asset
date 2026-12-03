@@ -15,19 +15,80 @@ MonoBehaviour:
   allItems:
   - itemID: chai_nuoc
     itemName: chai nuoc
-    artwork: {fileID: 21300000, guid: e6980047a67da824b8321954da72e52c, type: 3}
-    shapeData: {fileID: 11400000, guid: bb4672a6625a6a64b9f97a30d4e1e35b, type: 2}
+    artwork: {fileID: 1680119216083518918, guid: cc2fc920fcdf4d945962c286ba65c8f4, type: 3}
+    shapeData: {fileID: 11400000, guid: f8305bf8fee96394eb0b07915fcfc9f3, type: 2}
     mergeTargetID: nap_chai
     resultItemID: chai_nuoc_moi
   - itemID: nap_chai
     itemName: nap chai
-    artwork: {fileID: 0}
-    shapeData: {fileID: 0}
+    artwork: {fileID: -7848067221210295202, guid: 31eb29f6791e10d408706e6026e4d367, type: 3}
+    shapeData: {fileID: 11400000, guid: a350cdc1520404543943301641f8a329, type: 2}
     mergeTargetID: chai_nuoc
     resultItemID: chai_nuoc_moi
   - itemID: chai_nuoc_moi
     itemName: chai nuoc moi
-    artwork: {fileID: 0}
-    shapeData: {fileID: 0}
+    artwork: {fileID: -503842697926893237, guid: d561394f453130640992989d6d9a8504, type: 3}
+    shapeData: {fileID: 11400000, guid: f8305bf8fee96394eb0b07915fcfc9f3, type: 2}
     mergeTargetID: 
     resultItemID: 
+  - itemID: cai_o
+    itemName: cai o
+    artwork: {fileID: 0}
+    shapeData: {fileID: 11400000, guid: 30b0ac5e35d706f4da4a88500ca6a1b3, type: 2}
+    mergeTargetID: 
+    resultItemID: 
+  - itemID: chu_l
+    itemName: chu l
+    artwork: {fileID: 0}
+    shapeData: {fileID: 11400000, guid: bb4672a6625a6a64b9f97a30d4e1e35b, type: 2}
+    mergeTargetID: 
+    resultItemID: 
+  - itemID: cheo
+    itemName: cheo
+    artwork: {fileID: 0}
+    shapeData: {fileID: 11400000, guid: 2eb92386c4234a140b8dcc34a3cba1c7, type: 2}
+    mergeTargetID: 
+    resultItemID: 
+  allPossibleGrid:
+  - gridSize: 0
+    shapeData: {fileID: 11400000, guid: 5ca8c3dcb157a4d4fba5e0670676e662, type: 2}
+    scale: 0.73
+    BagBgScaleX: 1.35
+    BagBgScaleY: 1.35
+    BagBgScaleZ: 1.35
+  - gridSize: 1
+    shapeData: {fileID: 11400000, guid: 4937bf8125d13d94e95b92954060ff4c, type: 2}
+    scale: 0.73
+    BagBgScaleX: 1.7
+    BagBgScaleY: 1.3
+    BagBgScaleZ: 1.7
+  - gridSize: 2
+    shapeData: {fileID: 11400000, guid: edf49a47649c3e1428780316874c0be4, type: 2}
+    scale: 0.73
+    BagBgScaleX: 1.7
+    BagBgScaleY: 1.7
+    BagBgScaleZ: 1.7
+  - gridSize: 3
+    shapeData: {fileID: 11400000, guid: f106f2d7d25a95e4fa25a64d9605dad9, type: 2}
+    scale: 0.68
+    BagBgScaleX: 1.95
+    BagBgScaleY: 1.65
+    BagBgScaleZ: 1.95
+  - gridSize: 4
+    shapeData: {fileID: 11400000, guid: 022c6d70b8bfb774883d3d2e2fdefee0, type: 2}
+    scale: 0.68
+    BagBgScaleX: 1.95
+    BagBgScaleY: 1.95
+    BagBgScaleZ: 1.95
+  - gridSize: 5
+    shapeData: {fileID: 11400000, guid: 73ce2dcd99676bc4eb9e6f27d534bce2, type: 2}
+    scale: 0.58
+    BagBgScaleX: 1.95
+    BagBgScaleY: 1.75
+    BagBgScaleZ: 1.95
+  - gridSize: 6
+    shapeData: {fileID: 11400000, guid: 70f6c28b6cee95d47ab3171009974236, type: 2}
+    scale: 0.58
+    BagBgScaleX: 1.95
+    BagBgScaleY: 1.95
+    BagBgScaleZ: 1.95

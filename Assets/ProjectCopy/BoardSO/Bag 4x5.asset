@@ -9,8 +9,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 05e682b06b271c34fb510b59ab150739, type: 3}
-  m_Name: Level1
+  m_Script: {fileID: 11500000, guid: 4aa096e01e8eff642826371b8caabc30, type: 3}
+  m_Name: Bag 4x5
   m_EditorClassIdentifier: 
-  itemsToSpawnIDs:
-  - chai_nuoc
+  Rows: 4
+  Cols: 5
+  HinhDang:
+  - 00000
+  - 00000
+  - 00000
+  - 00000

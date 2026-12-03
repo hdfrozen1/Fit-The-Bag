@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class BagGrid : MonoBehaviour
+public class ImageBagGrid : MonoBehaviour
 {
     [Header("Bag Shape Data")]
     public ShapeData BagShape;
@@ -12,8 +12,8 @@ public class BagGrid : MonoBehaviour
     public float distanceBetweenCell = 0;
 
     public GameObject cellPrefab; // Prefab của ô vuông (Sprite hình vuông đơn giản)
-    private Cell[,] cells;
-    private List<Cell> cellsForAvaiable = new List<Cell>();
+    private ImageCell[,] cells;
+    private List<ImageCell> cellsForAvaiable = new List<ImageCell>();
     void Start()
     {
         GenerateBagShapeAndData();
@@ -26,7 +26,7 @@ public class BagGrid : MonoBehaviour
             Rows = BagShape.Rows;
             Cols = BagShape.Cols;
             bagData = new int[Rows, Cols];
-            cells = new Cell[Rows, Cols];
+            cells = new ImageCell[Rows, Cols];
             for (int i = 0; i < Rows; i++)
             {
                 for (int j = 0; j < Cols; j++)
@@ -54,7 +54,7 @@ public class BagGrid : MonoBehaviour
                     cell.transform.localPosition = localPos;
                     cell.name = $"BagCell_{r}_{c}";
 
-                    cells[r, c] = cell.GetComponent<Cell>();
+                    cells[r, c] = cell.GetComponent<ImageCell>();
                 }
 
             }
@@ -64,7 +64,7 @@ public class BagGrid : MonoBehaviour
     {
         if (cellsForAvaiable.Count != 0)
         {
-            foreach (Cell item in cellsForAvaiable)
+            foreach (ImageCell item in cellsForAvaiable)
             {
                 item.ChangeColorToNormal();
             }
@@ -87,7 +87,7 @@ public class BagGrid : MonoBehaviour
         }
         if (cellsForAvaiable.Count == greenCellCount)
         {
-            foreach (Cell item in cellsForAvaiable)
+            foreach (ImageCell item in cellsForAvaiable)
             {
                 item.ChangeColorToAvaiable();
             }
@@ -97,10 +97,10 @@ public class BagGrid : MonoBehaviour
     {
         // (int)anchor.x, (int)anchor.y là VỊ TRÍ của ô => [(int)anchor.y,(int)anchor.x] là dữ liệu ô đó trên bagData
         bool result = true;
-        Debug.Log("(int)anchor.y + rows: " + (int)anchor.y + " " + rows);
-        Debug.Log("(int)anchor.x + cols: " + (int)anchor.x + " " + cols);
-        Debug.Log("this Rows :" + this.Rows);
-        Debug.Log("this Cols :" + this.Cols);
+        // Debug.Log("(int)anchor.y + rows: " + (int)anchor.y + " " + rows);
+        // Debug.Log("(int)anchor.x + cols: " + (int)anchor.x + " " + cols);
+        // Debug.Log("this Rows :" + this.Rows);
+        // Debug.Log("this Cols :" + this.Cols);
         if ((int)anchor.y + rows > this.Rows || (int)anchor.y < 0 || (int)anchor.x + cols > this.Cols || (int)anchor.x < 0)
         {
             return false;
@@ -118,7 +118,7 @@ public class BagGrid : MonoBehaviour
         }
         return result;
     }
-    public void ChangeBagGridData(Vector2 anchor, int rows, int cols, int[,] data, bool isInTheBag)
+    public void ChangeImageBagGridData(Vector2 anchor, int rows, int cols, int[,] data, bool isInTheBag)
     {
         for (int i = (int)anchor.y; i < (int)anchor.y + rows; i++)
         {

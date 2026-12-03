@@ -9,11 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4aa096e01e8eff642826371b8caabc30, type: 3}
-  m_Name: ShapeData2
+  m_Script: {fileID: 11500000, guid: 05e682b06b271c34fb510b59ab150739, type: 3}
+  m_Name: Level1
   m_EditorClassIdentifier: 
-  Rows: 2
-  Cols: 2
-  HinhDang:
-  - 10
-  - 01
+  itemsToSpawnIDs:
+  - chai_nuoc
+  - cai_o
+  gridSizeToSpawn: 2

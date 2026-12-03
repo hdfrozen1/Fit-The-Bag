@@ -265,7 +265,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!61 &1347066756
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -331,6 +331,7 @@ MonoBehaviour:
     shapeData: {fileID: 0}
     mergeTargetID: 
     resultItemID: 
+  ID: 
   cellSize: 1
   distanceBetweenCell: 0
   bagRoot: {fileID: 185278844}
@@ -523,7 +524,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1550477484
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -543,6 +544,7 @@ MonoBehaviour:
     shapeData: {fileID: 0}
     mergeTargetID: 
     resultItemID: 
+  ID: 
   cellSize: 1
   distanceBetweenCell: 0
   bagRoot: {fileID: 185278844}
@@ -643,7 +645,11 @@ MonoBehaviour:
   AllLevels:
   - {fileID: 11400000, guid: 25a41e830628dc84c861ff58670faa97, type: 2}
   CurrentLevel: 0
+  cellSize: 1
+  distanceBetweenCell: 0
   bagRoot: {fileID: 185278844}
+  smallScale: 0.5
+  normalScale: 1
   CellPrefab: {fileID: 4655002494817007925, guid: c6bec2df04f26fb4ab537cd8abc1f4f8, type: 3}
 --- !u!4 &1960983016
 Transform:

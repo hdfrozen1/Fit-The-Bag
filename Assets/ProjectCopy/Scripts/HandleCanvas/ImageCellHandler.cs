@@ -1,14 +1,14 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class CellHandler : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
+public class ImageCellHandler : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
 {
-    private ItemDragHandler parentManager;
+    private ImageItemDragHandler parentManager;
 
     void Start()
     {
         // Tự động tìm script quản lý ở Object cha lớn nhất
-        parentManager = GetComponentInParent<ItemDragHandler>();
+        parentManager = GetComponentInParent<ImageItemDragHandler>();
     }
 
     // --- 1. SỰ KIỆN KÉO THẢ (Truyền lên cha) ---
@@ -30,6 +30,7 @@ public class CellHandler : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     // --- 2. SỰ KIỆN VA CHẠM TRIGGER (Truyền lên cha) ---
     void OnTriggerEnter2D(Collider2D other)
     {
+        Debug.Log(other.transform.root.name);
         if (parentManager != null) 
         {
             // Kiểm tra xem ô con này có đang chạm vào ô con của vật thể KHÁC không
@@ -37,6 +38,7 @@ public class CellHandler : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
             if (other.transform.root != transform.root)
             {
                 parentManager.RegisterCollision(other.transform.root.gameObject);
+                Debug.Log(other.transform.root.name);
             }
         }
     }

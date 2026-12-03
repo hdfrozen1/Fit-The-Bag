@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "ShapeData", menuName = "Scriptable Objects/ShapeData")]
@@ -33,4 +34,28 @@ public class ItemDefinition
     public string mergeTargetID;    // VD: "o_khoa"
     public string resultItemID;     // VD: "khoa_da_mo" (ID của món đồ mới sau khi ghép thành công)
 
+}
+
+[Serializable]
+public class GridInformation
+{
+    [Header("Thông tin cơ bản của grid")]
+    public GridSize gridSize; // 3x3 ,4x4
+    public ShapeData shapeData; 
+    public float scale;
+    [Header("Thông tin cơ bản của bag bg")]
+    public float BagBgScaleX;
+    public float BagBgScaleY;
+    public float BagBgScaleZ;
+
+}
+public enum GridSize
+{
+    Size_3x3,
+    Size_3x4,
+    Size_4x4,
+    Size_4x5,
+    Size_5x5,
+    Size_5x6,
+    Size_6x6,
 }

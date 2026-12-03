@@ -14,6 +14,7 @@ public class ItemDragHandler : MonoBehaviour
     public ItemDefinition itemData;
     private int Row;
     private int Col;
+    public string ID;
     [Header("Cấu hình Lưới")]
     public float cellSize = 1f;
     public float distanceBetweenCell = 0;
@@ -27,7 +28,8 @@ public class ItemDragHandler : MonoBehaviour
 
     // Ma trận hình dáng (Ví dụ: Hình chữ L)
     // 1 là có khối thịt, 0 là khoảng trống
-    private GameObject collisionGameObject;
+    private ItemDragHandler otherCollisionItem;
+    private bool isOtherItem = false;
     private int[,] shape = new int[,]
     {
         { 1, 0 },
@@ -36,7 +38,13 @@ public class ItemDragHandler : MonoBehaviour
     };
 
     private Vector3 dragOffset; // Lưu độ lệch giữa ngón tay và gốc Object
-
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.K))
+        {
+            Init();
+        }
+    }
     public void Init()
     {
         rootPos = transform.position;
@@ -92,8 +100,10 @@ public class ItemDragHandler : MonoBehaviour
         Vector2 firstPos = new Vector2(0 * cellSize + 0 * distanceBetweenCell, -0 * cellSize - 0 * distanceBetweenCell);
         int lastRowCell = Row - 1;
         int lastColCell = Col - 1;
-        Vector2 lastPos = new Vector2(lastRowCell * cellSize + lastRowCell * distanceBetweenCell, -lastColCell * cellSize - lastColCell * distanceBetweenCell);
+        Vector2 lastPos = new Vector2(lastColCell * cellSize + lastColCell * distanceBetweenCell, -lastRowCell * cellSize - lastRowCell * distanceBetweenCell);
         Vector2 spritePos = (lastPos + firstPos) / 2;
+        Debug.Log(lastPos);
+        Debug.Log(firstPos);
         if (itemData.artwork != null)
         {
             GameObject sprite = new GameObject();
@@ -115,14 +125,18 @@ public class ItemDragHandler : MonoBehaviour
         // Lấy tọa độ thế giới của Object Balo và Vật phẩm hiện tại
         float bagX = bagRoot.position.x;
         float bagY = bagRoot.position.y;
+        Debug.Log("bag x :" + bagX);
+        Debug.Log("bag y :" + bagY);
 
         float itemX = transform.position.x;
         float itemY = transform.position.y;
 
         // Tính ra AnchorX (Cột) và AnchorY (Hàng) bằng toán làm tròn
         // (Chú ý: Vì Y đi xuống nên tính theo chiều ngược: bagY - itemY)
-        int anchorX = Mathf.RoundToInt((itemX - bagX) / (cellSize + distanceBetweenCell));
-        int anchorY = Mathf.RoundToInt((bagY - itemY) / (cellSize + distanceBetweenCell));
+        /// NOTE : khi ta scale tất cả grid, cellSize và distanceBetweenCell sẽ bị scale theo
+        /// nên phải nhân với normalScale(normalScale là scale của bagGrid và item) 
+        int anchorX = Mathf.RoundToInt((itemX - bagX) / (normalScale*(cellSize + distanceBetweenCell)));
+        int anchorY = Mathf.RoundToInt((bagY - itemY) / (normalScale*(cellSize + distanceBetweenCell)));
         return new Vector2(anchorX, anchorY);
     }
 
@@ -130,6 +144,7 @@ public class ItemDragHandler : MonoBehaviour
 
     public void HandlePointerDown(PointerEventData eventData)
     {
+        // khi đang ở trong bag thì khi bấm vào sẽ xóa data của bag tại ô đã đặt trước đó
         if (isInTheBag)
         {
             bagRoot.GetComponent<BagGrid>().ChangeBagGridData(anchorPointInBag, Row, Col, shape, isInTheBag);
@@ -164,33 +179,40 @@ public class ItemDragHandler : MonoBehaviour
         bool notCollision = bagRoot.GetComponent<BagGrid>().CheckCollision(anchorPointInBag, Row, Col, shape);
         if (!notCollision)
         {
-            // if (!collisionGameObject && !collisionGameObject.GetComponent<ItemDragHandler>().IsInTheBag)
-            // {
-            //     //hợp nhất, nếu không thì trả về vị trí cũ
-            // }
+            if (isOtherItem)
+            {
+                GameManager.Instance.CombineItem(this,otherCollisionItem);
+            }
             transform.position = rootPos;
             isInTheBag = false;
             return;
         }
 
         // Tạm thời bỏ qua Rules và Va chạm, ta ép vị trí Vật phẩm khớp chặt vào ô neo vừa tính
-        float snappedX = bagRoot.position.x + ((int)anchorPointInBag.x * cellSize) + ((int)anchorPointInBag.x) * distanceBetweenCell;
-        float snappedY = bagRoot.position.y - ((int)anchorPointInBag.y * cellSize) - ((int)anchorPointInBag.y) * distanceBetweenCell;
+        // Có cách dễ hơn là chuyển anchorPointInBag từ local thành worldPosition 
+
+        /// NOTE : khi ta scale tất cả grid, cellSize và distanceBetweenCell sẽ bị scale theo
+        /// nên phải nhân với normalScale(normalScale là scale của bagGrid và item) 
+        float snappedX = bagRoot.position.x + normalScale*(((int)anchorPointInBag.x * cellSize) + ((int)anchorPointInBag.x) * distanceBetweenCell);
+        float snappedY = bagRoot.position.y - normalScale*(((int)anchorPointInBag.y * cellSize) + ((int)anchorPointInBag.y) * distanceBetweenCell);
 
         transform.position = new Vector3(snappedX, snappedY, 0);
         bagRoot.GetComponent<BagGrid>().ChangeBagGridData(anchorPointInBag, Row, Col, shape, isInTheBag);
         isInTheBag = true;
+        GameManager.Instance.CheckWin();
 
         // Tùy chọn: Nếu bạn muốn nó thu nhỏ lại khi thả ra ngoài (chưa làm ở bước này)
         // transform.localScale = new Vector3(smallScale, smallScale, 1f);
     }
     public void RegisterCollision(GameObject gameObject)
     {
-        collisionGameObject = gameObject;
+        
+        isOtherItem = gameObject.TryGetComponent<ItemDragHandler>(out otherCollisionItem);
     }
     public void UnregisterCollision(GameObject gameObject)
     {
-        collisionGameObject = null;
+        isOtherItem =false;
+        otherCollisionItem = null;
     }
 
 }

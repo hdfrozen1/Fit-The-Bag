@@ -1,0 +1,1586 @@
+fileFormatVersion: 2
+guid: 2d3c67ceede4db841b124c37fbefa33e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7806094118461145354
+    second: user_items_spritesheet_0
+  - first:
+      213: 4738732744179399292
+    second: user_items_spritesheet_1
+  - first:
+      213: 1602515740131075716
+    second: user_items_spritesheet_2
+  - first:
+      213: 6283690318829156208
+    second: user_items_spritesheet_3
+  - first:
+      213: 6558807486319830109
+    second: user_items_spritesheet_4
+  - first:
+      213: 4987656867873515058
+    second: user_items_spritesheet_5
+  - first:
+      213: -2657512690906028265
+    second: user_items_spritesheet_6
+  - first:
+      213: -6965555099364261186
+    second: user_items_spritesheet_7
+  - first:
+      213: -3227620294473837242
+    second: user_items_spritesheet_8
+  - first:
+      213: 2659864090673076177
+    second: user_items_spritesheet_9
+  - first:
+      213: -5583975473354353027
+    second: user_items_spritesheet_10
+  - first:
+      213: 1049864888906678141
+    second: user_items_spritesheet_11
+  - first:
+      213: -5776144554907086381
+    second: user_items_spritesheet_12
+  - first:
+      213: 2346632847214685598
+    second: user_items_spritesheet_13
+  - first:
+      213: -2621023506904781308
+    second: user_items_spritesheet_14
+  - first:
+      213: 8374020376757324023
+    second: user_items_spritesheet_15
+  - first:
+      213: -6441311847305508899
+    second: user_items_spritesheet_16
+  - first:
+      213: -6482196050934488053
+    second: user_items_spritesheet_17
+  - first:
+      213: -1333635129554197297
+    second: user_items_spritesheet_18
+  - first:
+      213: 3177635809670199573
+    second: user_items_spritesheet_19
+  - first:
+      213: -7402778114091168084
+    second: user_items_spritesheet_20
+  - first:
+      213: -2282466965149849743
+    second: user_items_spritesheet_21
+  - first:
+      213: 158154783329797322
+    second: user_items_spritesheet_22
+  - first:
+      213: -3214548715844601359
+    second: user_items_spritesheet_23
+  - first:
+      213: 5582042237680485380
+    second: user_items_spritesheet_24
+  - first:
+      213: -77952532257909722
+    second: user_items_spritesheet_25
+  - first:
+      213: 486319990077578666
+    second: user_items_spritesheet_26
+  - first:
+      213: -5654628991748899186
+    second: user_items_spritesheet_27
+  - first:
+      213: -5260651371880089388
+    second: user_items_spritesheet_28
+  - first:
+      213: 8428454544872777539
+    second: user_items_spritesheet_29
+  - first:
+      213: 4128983197789582482
+    second: user_items_spritesheet_30
+  - first:
+      213: 1478034937435756439
+    second: user_items_spritesheet_31
+  - first:
+      213: 8266903171215082927
+    second: user_items_spritesheet_32
+  - first:
+      213: -6412160188600754693
+    second: user_items_spritesheet_33
+  - first:
+      213: 482771497682491226
+    second: user_items_spritesheet_34
+  - first:
+      213: -3809410759908786406
+    second: user_items_spritesheet_35
+  - first:
+      213: 567508175146799122
+    second: user_items_spritesheet_36
+  - first:
+      213: 5951296379074432853
+    second: user_items_spritesheet_37
+  - first:
+      213: -3234414947902200961
+    second: user_items_spritesheet_38
+  - first:
+      213: -7808698963452052433
+    second: user_items_spritesheet_39
+  - first:
+      213: 7822388964490066285
+    second: user_items_spritesheet_40
+  - first:
+      213: 4729617164308018222
+    second: user_items_spritesheet_41
+  - first:
+      213: -5080441390182707377
+    second: user_items_spritesheet_42
+  - first:
+      213: -5525978338842674646
+    second: user_items_spritesheet_43
+  - first:
+      213: 5746605452156119226
+    second: user_items_spritesheet_44
+  - first:
+      213: -8988598829741864856
+    second: user_items_spritesheet_45
+  - first:
+      213: 6620923074015077233
+    second: user_items_spritesheet_46
+  - first:
+      213: -8591436672345956611
+    second: user_items_spritesheet_47
+  - first:
+      213: -189368718174629110
+    second: user_items_spritesheet_48
+  - first:
+      213: 1748280596437760747
+    second: user_items_spritesheet_49
+  - first:
+      213: -1084436638926053432
+    second: user_items_spritesheet_50
+  - first:
+      213: 1723583972316672181
+    second: user_items_spritesheet_51
+  - first:
+      213: 2123241527810001823
+    second: user_items_spritesheet_52
+  - first:
+      213: -7637255237751377335
+    second: user_items_spritesheet_53
+  - first:
+      213: -6343223874255197348
+    second: user_items_spritesheet_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flycam_mini
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1024
+        width: 320
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cfc8d41baa92d60800000000000000
+      internalID: 7866005902666300474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: day_den_nhay
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1021
+        width: 274
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f56c3c3dbb04bf0800000000000000
+      internalID: -342067053483106469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xien_keo_nuong
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1016
+        width: 68
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118967548677bdbc0800000000000000
+      internalID: -3757278174384842735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bo_cau_ca
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1024
+        width: 80
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654109de45b6ede40800000000000000
+      internalID: 5683097792295212118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bao_vot_cau_long
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1024
+        width: 104
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c189f9ccb4763c6f0800000000000000
+      internalID: -665574744667482084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: can_cau
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1140
+        width: 308
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5888d931a546600800000000000000
+      internalID: 460592102192481771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: day_thung
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1164
+        width: 324
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78619d038cfcc4910800000000000000
+      internalID: 1823060407898150535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goi_chu_u
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 784
+        width: 304
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dfcaba410113550800000000000000
+      internalID: 6138705448048327997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ong_tho_lan
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 787
+        width: 324
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1186d59105bc5910800000000000000
+      internalID: 1827534567219036442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vot_cau_long
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 788
+        width: 309
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2365f99eae0936920800000000000000
+      internalID: 2982386716865680946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoa_chu_u
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 776
+        width: 312
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa1fceeaaed03c90800000000000000
+      internalID: -7192003779178325329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: o_cam_dien_dai
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 792
+        width: 329
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2d00686a7c497f0800000000000000
+      internalID: -606640531761474845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noi_cam_trai
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 548
+        width: 192
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab718513a10ea7130800000000000000
+      internalID: 3565408458118797242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noi_sup_ca
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 548
+        width: 196
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424254d2828625d30800000000000000
+      internalID: 4418708706171364388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bo_ngu_du_lich
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 544
+        width: 192
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a584ab270fc289940800000000000000
+      internalID: 5303037972457343066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bo_flycam_gap_gon
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 544
+        width: 192
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdca9f40d7efd6460800000000000000
+      internalID: 7236719989162093791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bo_lan_bien
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 562
+        width: 198
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad0168a8f0edc510800000000000000
+      internalID: 1571159203603615139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuoc_e_ke
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 540
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c86bc570fcac6540800000000000000
+      internalID: 5002563434870171849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gau_bong_nho
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 528
+        width: 160
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a564e51ab4973dde0800000000000000
+      internalID: -1309569700897864102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_ngu_cam_dien_1
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 530
+        width: 151
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aead3576b714923b0800000000000000
+      internalID: -5536822268604982550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_ngu_cam_dien_2
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 600
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f46e7659b40eb650800000000000000
+      internalID: 6250438526903411958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuon_day_leo
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 286
+        width: 110
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fc80d13bf7795c0800000000000000
+      internalID: -4208754919491448965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_ngu_coc
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 296
+        width: 80
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b8c77df1fb90db0800000000000000
+      internalID: -4825115382270620814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: que_dan
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 297
+        width: 92
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d085d583833e54660800000000000000
+      internalID: 7369546195864999949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ban_chai
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 284
+        width: 40
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3654c20d3ad921af0800000000000000
+      internalID: -427105687748983453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_ngu
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 294
+        width: 96
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f2ed45f7448de70800000000000000
+      internalID: 9140130757423804305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bat_ngu_coc_sua
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 300
+        width: 97
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06236629c1d10610800000000000000
+      internalID: 1585779205673788940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khan_len_dan_do
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 296
+        width: 100
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca096d36f7789c80800000000000000
+      internalID: -8315764812463666492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coc_danh_rang
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 292
+        width: 88
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5977093d2fc1e660800000000000000
+      internalID: 7413434254765816157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: van_truot
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 402
+        width: 432
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5ac4275078a53c0800000000000000
+      internalID: -4370032030947432978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bep_mini
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 404
+        width: 208
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a811aa7f09e178d00800000000000000
+      internalID: 974781452328243594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ca_tuoi
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 168
+        width: 200
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294be4a57ca811950800000000000000
+      internalID: 6418063532797899922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bep_da_ngoai
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 156
+        width: 212
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a486833f3b728c0800000000000000
+      internalID: -4024049884827465211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tay_dieu_khien
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 168
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4c61d3a21947f90800000000000000
+      internalID: -6956775913781017422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kinh_lan
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 168
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aa306ce1f7b8280800000000000000
+      internalID: -9039992056868263369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keo_deo
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 180
+        width: 112
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa11bdc0f8ae1da0800000000000000
+      internalID: -5972150303650145548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hop_moi_cau
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 164
+        width: 88
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdc6a1494d91b4b0800000000000000
+      internalID: -5426383138045112881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: binh_gas_nho
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 156
+        width: 64
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751811b5f9ae90a00800000000000000
+      internalID: 723367185318248791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_leo_nui
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 157
+        width: 86
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c165b6641f53780800000000000000
+      internalID: -8703785420072805310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bang_gac
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 156
+        width: 96
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4955aeb12a9c3b0800000000000000
+      internalID: -5491680029822315332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lo_sat_trung
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 156
+        width: 66
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb45b7f513fb2bb0800000000000000
+      internalID: -4959603288942752842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tui_so_cuu
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 164
+        width: 92
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac73459147f456b90800000000000000
+      internalID: -7249300665123194934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bit_mat_ngu
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 48
+        width: 96
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8910eea889d40db10800000000000000
+      internalID: 2004187151741092248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: qua_cau_long
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 24
+        width: 56
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf241bd498c4efb0800000000000000
+      internalID: -4619346776119038033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuc_rubik
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 28
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1235da7453c058a0800000000000000
+      internalID: -6318335509595344353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dong_ho
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 20
+        width: 83
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5ebd705eaf119d0800000000000000
+      internalID: -2805185231288801836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banh_mi_goi
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 26
+        width: 80
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e63d6c025682920800000000000000
+      internalID: 2965731546072575641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hu_mut_dau
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 28
+        width: 76
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a544f5e9e9a9b70800000000000000
+      internalID: 8906605616118913679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hop_sua_dac
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 32
+        width: 72
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8b6cf1335809670800000000000000
+      internalID: 8543474947744774373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuon_len
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 15
+        width: 96
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073b5628abccf1120800000000000000
+      internalID: 2386851428953338736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kem_danh_rang
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 52
+        width: 100
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708a69e07b2f38f20800000000000000
+      internalID: 3423847009769400327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: so_bo_tui
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 28
+        width: 72
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedde25616310d230800000000000000
+      internalID: 3661447806082538991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: but_may
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 24
+        width: 37
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1938b385be7554d0800000000000000
+      internalID: -3146469446584354531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banh_mi_mut_dau
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 26
+        width: 80
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7888d7e24f8123470800000000000000
+      internalID: 8372782094266239111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: so_tay_gai_but
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 28
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314123f14103ce060800000000000000
+      internalID: 6984009985125651475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ban_chai: -427105687748983453
+      bang_gac: -5491680029822315332
+      banh_mi_goi: 2965731546072575641
+      banh_mi_mut_dau: 8372782094266239111
+      bao_vot_cau_long: -665574744667482084
+      bat_ngu_coc_sua: 1585779205673788940
+      bep_da_ngoai: -4024049884827465211
+      bep_mini: 974781452328243594
+      binh_gas_nho: 723367185318248791
+      bit_mat_ngu: 2004187151741092248
+      bo_cau_ca: 5683097792295212118
+      bo_flycam_gap_gon: 7236719989162093791
+      bo_lan_bien: 1571159203603615139
+      bo_ngu_du_lich: 5303037972457343066
+      but_may: -3146469446584354531
+      ca_tuoi: 6418063532797899922
+      can_cau: 460592102192481771
+      coc_danh_rang: 7413434254765816157
+      cuc_rubik: -6318335509595344353
+      cuon_day_leo: -4208754919491448965
+      cuon_len: 2386851428953338736
+      day_den_nhay: -342067053483106469
+      day_thung: 1823060407898150535
+      den_ngu: 9140130757423804305
+      den_ngu_cam_dien_1: -5536822268604982550
+      den_ngu_cam_dien_2: 6250438526903411958
+      dong_ho: -2805185231288801836
+      flycam_mini: 7866005902666300474
+      gau_bong_nho: -1309569700897864102
+      goi_chu_u: 6138705448048327997
+      hat_ngu_coc: -4825115382270620814
+      hop_moi_cau: -5426383138045112881
+      hop_sua_dac: 8543474947744774373
+      hu_mut_dau: 8906605616118913679
+      kem_danh_rang: 3423847009769400327
+      keo_deo: -5972150303650145548
+      khan_len_dan_do: -8315764812463666492
+      khoa_chu_u: -7192003779178325329
+      kinh_lan: -9039992056868263369
+      lo_sat_trung: -4959603288942752842
+      moc_leo_nui: -8703785420072805310
+      noi_cam_trai: 3565408458118797242
+      noi_sup_ca: 4418708706171364388
+      o_cam_dien_dai: -606640531761474845
+      ong_tho_lan: 1827534567219036442
+      qua_cau_long: -4619346776119038033
+      que_dan: 7369546195864999949
+      so_bo_tui: 3661447806082538991
+      so_tay_gai_but: 6984009985125651475
+      tay_dieu_khien: -6956775913781017422
+      thuoc_e_ke: 5002563434870171849
+      tui_so_cuu: -7249300665123194934
+      van_truot: -4370032030947432978
+      vot_cau_long: 2982386716865680946
+      xien_keo_nuong: -3757278174384842735
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

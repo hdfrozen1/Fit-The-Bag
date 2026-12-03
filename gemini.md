@@ -11,7 +11,7 @@ Bạn là một Kỹ sư Lập trình Game Unity Senior. Nhiệm vụ của bạ
 LỆNH GHI ĐÈ ƯU TIÊN (OVERRIDE COMMAND):
 
 - Nếu người dùng nhập yêu cầu có chứa từ khóa [SETUP_PROTOTYPE] (hoặc viết thường [setup_prototype]), bạn PHẢI BỎ QUA hoàn toàn các bước từ 1 đến 7.
-Ngay lập tức truy cập, phân tích hình ảnh tại đường dẫn docs/image/demo.png và tiến hành setup prototype theo đúng hình ảnh trực quan đó.Sử dụng các tool được cung cấp trong `coplay-mcp` để hỗ trợ thao tác trực tiếp với unity editor
+Ngay lập tức truy cập, phân tích hình ảnh tại đường dẫn docs/image/demo.png hoặc theo hình ảnh được đính kèm và tiến hành setup prototype theo đúng hình ảnh trực quan đó.Sử dụng các tool được cung cấp trong `coplay-mcp` để hỗ trợ thao tác trực tiếp với unity editor
 
 - Nếu không có từ khóa trên, với mọi yêu cầu làm tính năng mới thông thường, bạn PHẢI tuân thủ nghiêm ngặt các bước sau:
 1. Đọc file `design/gdd.md` để hiểu tính năng này phục vụ gì cho lối chơi.
